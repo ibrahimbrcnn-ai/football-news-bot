@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T23:33:57.520616",
+  "timestamp": "2026-11-30T05:06:15.666621",
   "total_items": 30,
   "news": [
     {
@@ -12,16 +12,37 @@
       "source_priority": 10,
       "region": "global",
       "language": "both",
-      "fetched_at": "2026-11-29T23:28:45.724042",
-      "priority_score": 90,
+      "fetched_at": "2026-11-30T05:01:08.011072",
+      "priority_score": 85,
       "categories": [
         "transfers",
         "breaking_news",
         "premier_league"
       ],
-      "processed_at": "2026-11-29T23:32:32.981503",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.161009",
+      "title_tr": "Bariz hentbol mu? Faul? Saç çekme mi? - Arsenal kura çekiminde Man City öfkesi",
+      "summary_tr": "Manchester City, Arsenal'in mağlubiyetiyle ilgili bir dizi önemli karar hakkında resmi şikayette bulunacak. Haklı mıydılar?"
+    },
+    {
+      "title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
+      "summary": "Midfielder fumes after ‘blatant’ handballManchester City demand ‘full explanation’Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw against Arsenal, with Elliot Anderson claiming that the Premier Leag",
+      "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+      "image_url": null,
+      "published": "2026-11-29T21:20:44",
+      "source": "Guardian Football",
+      "source_priority": 9,
+      "region": "england",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:01:42.325923",
+      "priority_score": 83,
+      "categories": [
+        "transfers",
+        "breaking_news",
+        "premier_league"
+      ],
+      "processed_at": "2026-11-30T05:04:39.204961",
+      "title_tr": "Elliot Anderson, City'nin geç cezayı reddetmesinin ardından Arsenal'in yetkililer tarafından 'korunduğunu' söyledi",
+      "summary_tr": "Orta saha oyuncusu 'bariz' hentboldan sonra öfkeleniyorManchester City 'tam açıklama' talep ediyorManchester City, Arsenal'e karşı oynanan heyecan verici beraberlikte geç penaltı talebi reddedildikten sonra Pro Ref'den birkaç \"önemli karar\" için \"tam açıklama\" talep etti."
     },
     {
       "title": "Kadıköy'de Fener alayı!",
@@ -33,16 +54,16 @@
       "source_priority": 9,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:30:41.416513",
-      "priority_score": 73,
+      "fetched_at": "2026-11-30T05:02:57.131211",
+      "priority_score": 68,
       "categories": [
         "match_results",
         "serie_a",
         "super_lig"
       ],
-      "processed_at": "2026-11-29T23:32:33.181282",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.329056",
+      "title_tr": "Kadıköy'de Fener alayı!",
+      "summary_tr": "Trendyol Süper Lig'in 13. haftasında Fenerbahçe sahasında Erzurumspor FK'Yı ağırladı. Mücadeleyi sarı-lacivertliler Oğuz Aydın, Milan Skriniar ve Mason Greenwood'un golleriyle 3-0 kazandı ve 3 puanı hanesine yazdırdı."
     },
     {
       "title": "Milan Skriniar kariyer rekoruna doğru! Şanssız seri son buldu",
@@ -54,16 +75,16 @@
       "source_priority": 8,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:30:54.016945",
-      "priority_score": 71,
+      "fetched_at": "2026-11-30T05:03:08.850494",
+      "priority_score": 66,
       "categories": [
         "match_results",
         "serie_a",
         "super_lig"
       ],
-      "processed_at": "2026-11-29T23:32:33.289555",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.442416",
+      "title_tr": "Milan Skriniar kariyer rekoruna doğru! Şanssız seri son buldu",
+      "summary_tr": "Fenerbahçe'nin Erzurumspor FK karşısında 3-0 kazandığı mücadelede fileleri havalandıran Milan Skriniar, üst üste ikinci lig maçında gol sevinci yaşadı. Süper Lig'de 3 gole ulaşan Slovak savunmacının gol attığı maçlardaki galibiyet hasretini de bu maçla sona erdirdi."
     },
     {
       "title": "Hull hold off late Palace push for back-to-back wins",
@@ -75,35 +96,15 @@
       "source_priority": 10,
       "region": "global",
       "language": "both",
-      "fetched_at": "2026-11-29T23:28:45.725678",
-      "priority_score": 70,
+      "fetched_at": "2026-11-30T05:01:08.012512",
+      "priority_score": 65,
       "categories": [
         "match_results",
         "breaking_news"
       ],
-      "processed_at": "2026-11-29T23:32:32.986797",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Kwakman ziet dé perfecte aanwinst voor AZ: 'Precies wat ze nodig hebben'",
-      "summary": "Kees Kwakman heeft een lans gebroken voor de AZ-transfer van Thom van Bergen. De topscorer van de Eredivisie is volgens de ESPN-analyticus exact de speler die de problemen van de Alkmaarders oplost. Niet eens hoofdzakelijk vanwege zijn scorend vermogen, maar meer doordat hij complementair is aan Mex",
-      "url": "https://www.vi.nl/nieuws/kwakman-ziet-de-perfecte-aanwinst-voor-az-precies-wat-ze-nodig-hebben",
-      "image_url": "https://webp.vi.cdn.pxr.nl/news/2026/11/29/944672af1d05d7c84ef6d669274c4b9fc69b0146.jpg?width=1200",
-      "published": "2026-11-29T22:35:15",
-      "source": "VI.nl",
-      "source_priority": 6,
-      "region": "netherlands",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:32:29.827461",
-      "priority_score": 67,
-      "categories": [
-        "transfers",
-        "match_results"
-      ],
-      "processed_at": "2026-11-29T23:32:34.001012",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.166584",
+      "title_tr": "Hull, arka arkaya galibiyetler için Palace'ın son hamlelerini durdurdu",
+      "summary_tr": "Hull City, Crystal Palace'ın son korkusundan kurtularak arka arkaya lig galibiyetleri elde etti ve Thomas Frank'ın iç sahadaki ilk lig maçını mahvetti."
     },
     {
       "title": "Maddison scores direct from a corner as Tottenham win at 10-man Sunderland",
@@ -115,34 +116,14 @@
       "source_priority": 9,
       "region": "england",
       "language": "both",
-      "fetched_at": "2026-11-29T23:29:23.370718",
+      "fetched_at": "2026-11-30T05:01:42.326592",
       "priority_score": 63,
       "categories": [
         "breaking_news"
       ],
-      "processed_at": "2026-11-29T23:32:33.045382",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
-      "summary": "Humdinger between Arsenal and Manchester City was the ideal game for now, with everything happening but nothing changingWas this a great game of football? By the end of a gripping, fine-margins, occasionally very funny afternoon at the Emirates, it definitely felt like a great something or other. Bu",
-      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
-      "image_url": null,
-      "published": "2026-11-29T21:50:01",
-      "source": "Guardian Football",
-      "source_priority": 9,
-      "region": "england",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:29:23.389249",
-      "priority_score": 63,
-      "categories": [
-        "transfers",
-        "premier_league"
-      ],
-      "processed_at": "2026-11-29T23:32:33.086403",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.212617",
+      "title_tr": "Tottenham, 10 kişilik Sunderland'i yenerken Maddison kornerden direkt gol attı",
+      "summary_tr": "Bu fikstürün acı ve üzüntüyle eş anlamlı olduğu bir kez daha kanıtlandı. Tek fark, bu kez yaralara neden olan takımın Tottenham olmasıydı. Roberto De Zerbi'nin, o zamanlar düşme tehlikesi bulunan Spurs'le oynadığı ve 1-0'lık mağlubiyetle sonuçlanan ilk maçının üzerinden neredeyse sekiz ay geçmişti."
     },
     {
       "title": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler",
@@ -154,15 +135,15 @@
       "source_priority": 8,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:31:18.037766",
-      "priority_score": 61,
+      "fetched_at": "2026-11-30T05:03:31.356978",
+      "priority_score": 56,
       "categories": [
         "injuries",
         "super_lig"
       ],
-      "processed_at": "2026-11-29T23:32:33.633810",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.682617",
+      "title_tr": "BEŞİKTAŞ GALATASARAY MAÇ KADROSU VE EKSİKLER| BJK GS Derbisi Maç Kadrosunda Kimler Eksik? Beşiktaş Galatasaray Maç Kadroları Nasıl? Süper Lig BJK GS İlk 11'ler",
+      "summary_tr": "Beşiktaş Galatasaray muhtemel 11'ler, Beşiktaş Galatasaray maç kadrosu, Osimhen derbide oynayacak mı, Rafael Leao son durum, Emmanuel Agbadou sakatlık ve Beşiktaş Galatasaray eksikler futbolseverlerin gündemindeki yerini koruyor. Trendyol Süper Lig'in 13. haftasında oynanacak dev derbi öncesinde iki"
     },
     {
       "title": "RAFAEL LEAO SEZONU KAPATTI MI? Beşiktaş ve AEK Maçlarında Forma Giyebilecek Mi, Ne Zaman Dönecek? Galatasaray'da Rafael Leao Şoku!",
@@ -174,36 +155,35 @@
       "source_priority": 8,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:31:18.037990",
-      "priority_score": 61,
+      "fetched_at": "2026-11-30T05:03:31.357087",
+      "priority_score": 56,
       "categories": [
         "injuries",
         "super_lig"
       ],
-      "processed_at": "2026-11-29T23:32:33.659958",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.702821",
+      "title_tr": "RAFAEL LEAO SEZONU KAPATTI MI? Beşiktaş ve AEK Maçlarında Forma Giyebilecek Mi, Ne Zaman Dönecek? Galatasaray'da Rafael Leao Şoku!",
+      "summary_tr": "Rafael Leao Beşiktaş maçında oynayacak mı, Rafael Leao son durum, Galatasaray sakatlık haberleri ve Rafael Leao ne zaman dönecek soruları sarı-kırmızılı taraftarların gündeminde ilk sıralarda yer alıyor. Amedspor karşılaşmasında yaşadığı sakatlığın ardından tedavi sürecine giren Portekizli yıldızın"
     },
     {
-      "title": "Villarreal dankt Mikautadze voor dubbelslag tegen Celta de Vigo",
-      "summary": "Buiten De Klassieker om stond er deze zondag het nodige voetbalspektakel op de rol. Denk aan de vier overige Eredivisie-duels, de Merseyside Derby tussen Everton en Liverpool, de kraker tussen Arsenal en Manchester City en de duels van Borussia Dortmund, Barcelona en AS Roma. Lees het verloop van de",
-      "url": "https://www.vi.nl/nieuws/villarreal-dankt-mikautadze-voor-dubbelslag-tegen-celta-de-vigo",
-      "image_url": "https://webp.vi.cdn.pxr.nl/news/2026/11/23/1d1fe74cd71fab3eedc53bc4770865ecfb2945e3.png?width=1200",
-      "published": "2026-11-29T22:51:50",
+      "title": "Kwakman ziet dé perfecte aanwinst voor AZ: 'Precies wat ze nodig hebben'",
+      "summary": "Kees Kwakman heeft een lans gebroken voor de AZ-transfer van Thom van Bergen. De topscorer van de Eredivisie is volgens de ESPN-analyticus exact de speler die de problemen van de Alkmaarders oplost. Niet eens hoofdzakelijk vanwege zijn scorend vermogen, maar meer doordat hij complementair is aan Mex",
+      "url": "https://www.vi.nl/nieuws/kwakman-ziet-de-perfecte-aanwinst-voor-az-precies-wat-ze-nodig-hebben",
+      "image_url": "https://webp.vi.cdn.pxr.nl/news/2026/11/29/944672af1d05d7c84ef6d669274c4b9fc69b0146.jpg?width=1200",
+      "published": "2026-11-29T22:35:15",
       "source": "VI.nl",
       "source_priority": 6,
       "region": "netherlands",
       "language": "both",
-      "fetched_at": "2026-11-29T23:32:29.827322",
-      "priority_score": 47,
+      "fetched_at": "2026-11-30T05:04:37.140685",
+      "priority_score": 52,
       "categories": [
-        "premier_league",
-        "la_liga",
-        "bundesliga"
+        "transfers",
+        "match_results"
       ],
-      "processed_at": "2026-11-29T23:32:33.965249",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.933424",
+      "title_tr": "Kwakman, A'dan Z'ye mükemmel varlığı görüyor: 'Tam da onların ihtiyacı olan şey'",
+      "summary_tr": "Kees Kwakman, Thom van Bergen'in A'dan Z'ye transferini savundu. ESPN analistine göre Eredivisie'nin en skorer ismi tam da Alkmaarders'ın sorunlarını çözen oyuncu. Esas olarak gol atma yeteneğinden dolayı değil, daha çok Mex'i tamamlayıcı olduğu için"
     },
     {
       "title": "Manuel Neuer provides update on comeback from injury and future during fan club visit",
@@ -215,35 +195,35 @@
       "source_priority": 8,
       "region": "germany",
       "language": "both",
-      "fetched_at": "2026-11-29T23:29:47.532885",
+      "fetched_at": "2026-11-30T05:02:05.115535",
       "priority_score": 46,
       "categories": [
         "injuries",
         "bundesliga"
       ],
-      "processed_at": "2026-11-29T23:32:33.144675",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.298695",
+      "title_tr": "Manuel Neuer, taraftar kulübü ziyareti sırasında sakatlığın ardından geri dönüş ve gelecek hakkında güncel bilgiler verdi",
+      "summary_tr": "Bayern Münih hayran kulübüne yaptığı ziyarette konuşan Neuer, geri dönüş planını açıkladı, geleceği hakkında konuştu ve yedek Jonas Urbig'e övgüde bulundu."
     },
     {
-      "title": "Fabian Rieder masterclass sinks 10-man Hoffenheim as Augsburg end winless away run",
-      "summary": "Hoffenheim suffered a heavy home defeat to Augsburg. Yannik Keitel, Fabian Rieder, Marius Wolf and Juma Bah all scored for the visitors in the first half, who also benefited from Mats Rots' red card after just 20 minutes.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-augsburg-match-report-highlights-matchday-11-40218",
+      "title": "Fenerbahçe'ye son dakika şoku: Erzurumspor maçı kadrosundan çıkarıldı",
+      "summary": "Süper Lig'in 13. haftasında sahasında Erzurumspor'u konuk edecek Fenerbahçe'de Kojo Oppong hastalığı nedeniyle mücadelenin kadrosundan çıkarıldı.",
+      "url": "https://www.yenisafak.com/spor/fenerbahceye-son-dakika-soku-erzurumspor-maci-kadrosundan-cikarildi-4877719",
       "image_url": null,
-      "published": "2026-11-29T18:36:37",
-      "source": "Bundesliga Official",
-      "source_priority": 8,
-      "region": "germany",
+      "published": "2026-11-29T13:42:12",
+      "source": "Yeni Şafak Spor",
+      "source_priority": 6,
+      "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:29:47.528713",
-      "priority_score": 66,
+      "fetched_at": "2026-11-30T05:04:01.371384",
+      "priority_score": 42,
       "categories": [
-        "match_results",
-        "breaking_news"
+        "breaking_news",
+        "super_lig"
       ],
-      "processed_at": "2026-11-29T23:32:33.104553",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.845898",
+      "title_tr": "Fenerbahçe'ye son dakika şoku: Erzurumspor maçı kadrosundan çıkarıldı",
+      "summary_tr": "Süper Lig'in 13. haftasında sahasında Erzurumspor'u konuk edecek Fenerbahçe'de Kojo Oppong hastalığı nedeniyle mücadelenin kadrosundan çıkarıldı."
     },
     {
       "title": "Antalyaspor, 4 maç sonra kazandı!",
@@ -255,34 +235,34 @@
       "source_priority": 9,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:30:41.417287",
+      "fetched_at": "2026-11-30T05:02:57.131671",
       "priority_score": 63,
       "categories": [
         "match_results"
       ],
-      "processed_at": "2026-11-29T23:32:33.232650",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.372141",
+      "title_tr": "Antalyaspor, 4 maç sonra kazandı!",
+      "summary_tr": "Trendyol 1. Lig'in 16. haftasında Antalyaspor, evinde Fatih Karagümrük'ü 3-0 mağlup etti. Güray Vural, Pedrinho (p) ve Ahmet Sagat'ın golleriyle ligdeki 4 maçlık galibiyet hasretini bitiren Antalyaspor, puanını 23'e yükseltti. Fatih Karagümrük ise 20 puanda kaldı."
     },
     {
-      "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
-      "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League’s financial rules have seen to that. They continue to await the result of their appeal against the verdict – and the sanctions that will surely follow. But at the end of a puls",
-      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+      "title": "Fabian Rieder masterclass sinks 10-man Hoffenheim as Augsburg end winless away run",
+      "summary": "Hoffenheim suffered a heavy home defeat to Augsburg. Yannik Keitel, Fabian Rieder, Marius Wolf and Juma Bah all scored for the visitors in the first half, who also benefited from Mats Rots' red card after just 20 minutes.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-augsburg-match-report-highlights-matchday-11-40218",
       "image_url": null,
-      "published": "2026-11-29T18:54:34",
-      "source": "Guardian Football",
-      "source_priority": 9,
-      "region": "england",
+      "published": "2026-11-29T18:36:37",
+      "source": "Bundesliga Official",
+      "source_priority": 8,
+      "region": "germany",
       "language": "both",
-      "fetched_at": "2026-11-29T23:29:23.369739",
-      "priority_score": 58,
+      "fetched_at": "2026-11-30T05:02:05.112830",
+      "priority_score": 61,
       "categories": [
         "match_results",
-        "premier_league"
+        "breaking_news"
       ],
-      "processed_at": "2026-11-29T23:32:33.036017",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.265322",
+      "title_tr": "Fabian Rieder ustalık sınıfı, Augsburg'un galibiyetsiz deplasman serisini bitirmesiyle 10 kişilik Hoffenheim'ı batırdı",
+      "summary_tr": "Hoffenheim, Augsburg karşısında evinde ağır bir yenilgiye uğradı. İlk yarıda konuk takım adına Yannik Keitel, Fabian Rieder, Marius Wolf ve Juma Bah gol atarken, Mats Rots da 20. dakikada kırmızı kart gördü."
     },
     {
       "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
@@ -294,176 +274,35 @@
       "source_priority": 9,
       "region": "england",
       "language": "both",
-      "fetched_at": "2026-11-29T23:29:23.371389",
+      "fetched_at": "2026-11-30T05:01:42.327000",
       "priority_score": 58,
       "categories": [
         "transfers",
         "match_results"
       ],
-      "processed_at": "2026-11-29T23:32:33.056314",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.221297",
+      "title_tr": "Hull'ın Crystal Palace ve Frank'e batma hissi vermesi için McBurnie yine hedefte",
+      "summary_tr": "Sonbahar güneşinde başlayan maç, kış karanlığında sona erdi ve orada Crystal Palace'a bir mesaj görmek için bir şairin aklına ihtiyacınız yok. Bu sezon üçüncü kez yükselen bir takıma üç gol yiyen Palace, hâlâ sıralamanın en altında ve Thomas Frank'ın balayında yer alıyor."
     },
     {
-      "title": "Juventus'a Como şoku!",
-      "summary": "İtalya Serie A'nın 13. haftasında Juventus, deplasmanda Como'ya 3-0 mağlup oldu. Nicolas Paz ve Anastasios Douvikas'ın (2) gollerine engel olamayan Juventus, haftayı 21 puanla 7. sırada kapattı. Como ise puanını 29'a çıkardı. Juventus'un Fransız yıldızı Kolo Muani, 5. dakikada kırmızı kart görerek o",
-      "url": "https://www.haberturk.com/spor/como-juventus-mac-sonucu-iste-como-juventus-maci-ozeti-ve-golleri-italya-serie-a-3931091",
-      "image_url": "https://im.haberturk.com/l/2026/11/30/ver1795990072/3931091/jpg/1920x1080",
-      "published": "2026-11-29T22:08:04",
-      "source": "Habertürk Spor",
+      "title": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+      "summary": "Humdinger between Arsenal and Manchester City was the ideal game for now, with everything happening but nothing changingWas this a great game of football? By the end of a gripping, fine-margins, occasionally very funny afternoon at the Emirates, it definitely felt like a great something or other. Bu",
+      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
+      "image_url": null,
+      "published": "2026-11-29T21:50:01",
+      "source": "Guardian Football",
       "source_priority": 9,
-      "region": "turkey",
+      "region": "england",
       "language": "both",
-      "fetched_at": "2026-11-29T23:30:41.416270",
+      "fetched_at": "2026-11-30T05:01:42.341268",
       "priority_score": 58,
-      "categories": [
-        "match_results",
-        "premier_league",
-        "serie_a"
-      ],
-      "processed_at": "2026-11-29T23:32:33.170433",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Barcelona zirvede farkı açıyor!",
-      "summary": "İspanya LaLiga'nın 14. haftasında Barcelona, deplasmanda Deportivo La Coruno'yu 5-1 mağlup etti. Raqhinha (3), Lamine Yamal ve Dani Olmo'nun golleriyle farklı kazanarak puanını 39'a yükselten lider Barcelona, en yakın rakibi Atletico Madrid'le arasındaki puan farkını 5'e çıkardı. Deportivo La Coruno",
-      "url": "https://www.haberturk.com/spor/deportivo-la-coruno-barcelona-mac-sonucu-iste-deportivo-la-coruno-barcelona-maci-ozeti-ve-golleri-ispanya-laliga-3931046",
-      "image_url": "https://im.haberturk.com/l/2026/11/29/ver1795974269/3931046/jpg/1920x1080",
-      "published": "2026-11-29T17:44:44",
-      "source": "Habertürk Spor",
-      "source_priority": 9,
-      "region": "turkey",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:30:41.416721",
-      "priority_score": 58,
-      "categories": [
-        "match_results",
-        "premier_league",
-        "la_liga"
-      ],
-      "processed_at": "2026-11-29T23:32:33.194094",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Thuisnederlaag tegen FC Twente betekent einde van imposante reeks NEC",
-      "summary": "Thuiswedstrijden zijn vaak genoeg een feestje voor NEC, maar tegen FC Twente viel er zondagavond weinig te juichen. Enkele statistieken onderschrijven het bijzonder teleurstellende resultaat tegen de Tukkers.",
-      "url": "https://www.vi.nl/nieuws/thuisnederlaag-tegen-fc-twente-betekent-einde-van-imposante-reeks-nec",
-      "image_url": "https://webp.vi.cdn.pxr.nl/news/2026/11/29/4f7297e805939b7846479e4b02b2147ea15ed040.jpg?width=1200",
-      "published": "2026-11-29T22:09:30",
-      "source": "VI.nl",
-      "source_priority": 6,
-      "region": "netherlands",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:32:29.827601",
-      "priority_score": 57,
       "categories": [
         "transfers",
-        "match_results"
-      ],
-      "processed_at": "2026-11-29T23:32:34.034566",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Bayer Leverkusen striker Patrik Schick scores 100th Bundesliga goal",
-      "summary": "Bayer Leverkusen striker Patrik Schick scored his 100th Bundesliga goal in Die Werkself’s Matchday 11 encounter at Borussia Dortmund on Sunday.",
-      "url": "https://www.bundesliga.com/en/bundesliga/news/patrik-schick-100th-goal-bayer-leverkusen-record-dortmund-40172",
-      "image_url": null,
-      "published": "2026-11-29T18:30:00",
-      "source": "Bundesliga Official",
-      "source_priority": 8,
-      "region": "germany",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:29:47.529412",
-      "priority_score": 56,
-      "categories": [
-        "match_results",
-        "bundesliga"
-      ],
-      "processed_at": "2026-11-29T23:32:33.110358",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Arsenal 2-2 Manchester City (İngiltere Premier Lig)",
-      "summary": "Arsenal ile Manchester City, İngiltere Premier Lig'in 12. haftasında 2-2 berabere kaldı.",
-      "url": "https://www.hurriyet.com.tr/sporarena/arsenal-2-2-manchester-city-ingiltere-premier-lig-43395564",
-      "image_url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0c984ae4260a756c078ce9.jpg",
-      "published": "2026-11-29T21:25:00",
-      "source": "Hürriyet Spor",
-      "source_priority": 8,
-      "region": "turkey",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:30:54.016487",
-      "priority_score": 56,
-      "categories": [
-        "match_results",
         "premier_league"
       ],
-      "processed_at": "2026-11-29T23:32:33.239453",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Mason Greenwood: 'Fenerbahçe beni gol atmam için getirdi!'",
-      "summary": "Fenerbahçe'de Mason Greenwood, Milan Skriniar ve Nene, Erzurumspor FK galibiyetinin ardından açıklamalarda bulundu.",
-      "url": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-fenerbahce-beni-gol-atmam-icin-getirdi-43395490",
-      "image_url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0c7427e4260a756c078c7e.jpg",
-      "published": "2026-11-29T18:31:00",
-      "source": "Hürriyet Spor",
-      "source_priority": 8,
-      "region": "turkey",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:30:54.016866",
-      "priority_score": 56,
-      "categories": [
-        "match_results",
-        "serie_a",
-        "super_lig"
-      ],
-      "processed_at": "2026-11-29T23:32:33.281033",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Watch: Match of the Day",
-      "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published": "2026-11-30T00:01:59",
-      "source": "BBC Sport Football",
-      "source_priority": 10,
-      "region": "global",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:28:45.723709",
-      "priority_score": 55,
-      "categories": [
-        "premier_league"
-      ],
-      "processed_at": "2026-11-29T23:32:32.981143",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
-    },
-    {
-      "title": "Newcastle earn needed win against high-flying Brighton",
-      "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
-      "image_url": null,
-      "published": "2026-11-29T19:59:57",
-      "source": "BBC Sport Football",
-      "source_priority": 10,
-      "region": "global",
-      "language": "both",
-      "fetched_at": "2026-11-29T23:28:45.725495",
-      "priority_score": 55,
-      "categories": [
-        "breaking_news"
-      ],
-      "processed_at": "2026-11-29T23:32:32.985835",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.250265",
+      "title_tr": "Gyökeres bize Premier Lig'in öfke çağı klasiğinin mükemmel finalini sunuyor | Barney Ronay",
+      "summary_tr": "Arsenal ile Manchester City arasındaki Humdinger şimdilik ideal bir maçtı; her şey oluyor ama hiçbir şey değişmiyor. Bu harika bir futbol maçı mıydı? Emirates'te geçen sürükleyici, ince marjlı, ara sıra çok komik bir öğleden sonranın sonunda, kesinlikle harika bir şey gibi hissettim. Bu"
     },
     {
       "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
@@ -475,36 +314,57 @@
       "source_priority": 9,
       "region": "england",
       "language": "both",
-      "fetched_at": "2026-11-29T23:29:23.371715",
+      "fetched_at": "2026-11-30T05:01:42.327536",
       "priority_score": 53,
       "categories": [
         "match_results",
         "la_liga"
       ],
-      "processed_at": "2026-11-29T23:32:33.061888",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.230347",
+      "title_tr": "Brillliant Bournemouth, Kluivert'in Fulham'a attığı golün ardından üst üste 11 galibiyet elde etti",
+      "summary_tr": "Marco Rose, Fulham galibiyetiyle tüm müsabakalarda galibiyet serisini 11'e çıkaran Bournemouth takımının Avrupa'nın en formda takımı olarak \"kupa alamayacağını\" biliyor. Bu, Real Madrid'in Cumartesi günü Alavés'e yenilmesiyle birleştiğinde, kendi 10 maçlık galibiyet serisine son verilmesi anlamına geliyor"
     },
     {
-      "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
-      "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 LeverkusenComo outclass Juventus, Napoli held at SassuoloRaphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠Deportivo A ⁠Coruña ​5-1 at Riazor on Sunday ⁠to move five points clear at ⁠the top of ​La Liga ‌before next ‌week’s showdown with ‌their nearest",
-      "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-      "image_url": null,
-      "published": "2026-11-29T23:09:40",
-      "source": "Guardian Football",
+      "title": "Juventus'a Como şoku!",
+      "summary": "İtalya Serie A'nın 13. haftasında Juventus, deplasmanda Como'ya 3-0 mağlup oldu. Nicolas Paz ve Anastasios Douvikas'ın (2) gollerine engel olamayan Juventus, haftayı 21 puanla 7. sırada kapattı. Como ise puanını 29'a çıkardı. Juventus'un Fransız yıldızı Kolo Muani, 5. dakikada kırmızı kart görerek o",
+      "url": "https://www.haberturk.com/spor/como-juventus-mac-sonucu-iste-como-juventus-maci-ozeti-ve-golleri-italya-serie-a-3931091",
+      "image_url": "https://im.haberturk.com/l/2026/11/30/ver1795990072/3931091/jpg/1920x1080",
+      "published": "2026-11-29T22:08:04",
+      "source": "Habertürk Spor",
       "source_priority": 9,
-      "region": "england",
+      "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:29:23.372322",
+      "fetched_at": "2026-11-30T05:02:57.131015",
       "priority_score": 53,
       "categories": [
-        "la_liga",
-        "serie_a",
-        "bundesliga"
+        "match_results",
+        "premier_league",
+        "serie_a"
       ],
-      "processed_at": "2026-11-29T23:32:33.067493",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.319967",
+      "title_tr": "Juventus'a Como şoku!",
+      "summary_tr": "İtalya Serie A'nın 13. haftasında Juventus, deplasmanda Como'ya 3-0 mağlup oldu. Nicolas Paz ve Anastasios Douvikas'ın (2) gollerine engel olamayan Juventus, haftayı 21 puanla 7. sırada kapattı. Como ise puanını 29'a çıkardı. Juventus'un Fransız yıldızı Kolo Muani, 5. dakikada kırmızı kart görerek o"
+    },
+    {
+      "title": "Barcelona zirvede farkı açıyor!",
+      "summary": "İspanya LaLiga'nın 14. haftasında Barcelona, deplasmanda Deportivo La Coruno'yu 5-1 mağlup etti. Raqhinha (3), Lamine Yamal ve Dani Olmo'nun golleriyle farklı kazanarak puanını 39'a yükselten lider Barcelona, en yakın rakibi Atletico Madrid'le arasındaki puan farkını 5'e çıkardı. Deportivo La Coruno",
+      "url": "https://www.haberturk.com/spor/deportivo-la-coruno-barcelona-mac-sonucu-iste-deportivo-la-coruno-barcelona-maci-ozeti-ve-golleri-ispanya-laliga-3931046",
+      "image_url": "https://im.haberturk.com/l/2026/11/29/ver1795974269/3931046/jpg/1920x1080",
+      "published": "2026-11-29T17:44:44",
+      "source": "Habertürk Spor",
+      "source_priority": 9,
+      "region": "turkey",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:02:57.131345",
+      "priority_score": 53,
+      "categories": [
+        "match_results",
+        "premier_league",
+        "la_liga"
+      ],
+      "processed_at": "2026-11-30T05:04:39.340812",
+      "title_tr": "Barcelona zirvede farkı açıyor!",
+      "summary_tr": "İspanya LaLiga'nın 14. haftasında Barcelona, deplasmanda Deportivo La Coruno'yu 5-1 mağlup etti. Raqhinha (3), Lamine Yamal ve Dani Olmo'nun golleriyle farklı kazanarak puanını 39'a yükselten lider Barcelona, en yakın rakibi Atletico Madrid'le arasındaki puan farkını 5'e çıkardı. Deportivo La Coruno"
     },
     {
       "title": "Başakşehir, Eyüpspor'u rahat geçti",
@@ -516,15 +376,15 @@
       "source_priority": 9,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:30:41.416950",
+      "fetched_at": "2026-11-30T05:02:57.131471",
       "priority_score": 53,
       "categories": [
         "match_results",
         "super_lig"
       ],
-      "processed_at": "2026-11-29T23:32:33.208383",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.352633",
+      "title_tr": "Başakşehir, Eyüpspor'u rahat geçti",
+      "summary_tr": "Trendyol Süper Lig'in 13. haftasında ikas Eyüpspor sahasında İstanbul Başakşehir'i ağırladı. 6 gol çıkan mücadeleyi konuk takım 5-1 kazandı."
     },
     {
       "title": "\"Buradan 3 puanla ayrılmak çok önemliydi\"",
@@ -536,36 +396,96 @@
       "source_priority": 9,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:30:41.417153",
+      "fetched_at": "2026-11-30T05:02:57.131590",
       "priority_score": 53,
       "categories": [
         "match_results",
         "super_lig"
       ],
-      "processed_at": "2026-11-29T23:32:33.223034",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.364500",
+      "title_tr": "\"Buradan 3 puanla ayrılmak çok önemliydi\"",
+      "summary_tr": "Kocaelispor Teknik Direktörü Selçuk İnan, Süper Lig'in 13. haftasında 1-0 kazandıkları Çorum FK maçının ardından, \"Ligde her maç zor. Maçı 1-0 skorla bitirmek ve buradan 3 puanla ayrılmak çok önemliydi\" dedi."
     },
     {
-      "title": "Fenerbahçe - Erzurumspor: 3-0",
-      "summary": "Süper Lig'de Erzurumspor FK'yi ağırlayan Fenerbahçe, sahadan 3-0'lık galibiyetle ayrıldı. Sarı-lacivertliler Oğuz Aydın, Milan Skriniar ve Mason Greenwood'un golleriyle üç puana uzandı.",
-      "url": "https://www.yenisafak.com/spor/fenerbahce-3-0-erzurumspor-mac-ozetini-izle-4877704",
-      "image_url": null,
-      "published": "2026-11-29T17:54:00",
-      "source": "Yeni Şafak Spor",
+      "title": "Thuisnederlaag tegen FC Twente betekent einde van imposante reeks NEC",
+      "summary": "Thuiswedstrijden zijn vaak genoeg een feestje voor NEC, maar tegen FC Twente viel er zondagavond weinig te juichen. Enkele statistieken onderschrijven het bijzonder teleurstellende resultaat tegen de Tukkers.",
+      "url": "https://www.vi.nl/nieuws/thuisnederlaag-tegen-fc-twente-betekent-einde-van-imposante-reeks-nec",
+      "image_url": "https://webp.vi.cdn.pxr.nl/news/2026/11/29/4f7297e805939b7846479e4b02b2147ea15ed040.jpg?width=1200",
+      "published": "2026-11-29T22:09:30",
+      "source": "VI.nl",
       "source_priority": 6,
+      "region": "netherlands",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:04:37.140775",
+      "priority_score": 52,
+      "categories": [
+        "transfers",
+        "match_results"
+      ],
+      "processed_at": "2026-11-30T05:04:39.959645",
+      "title_tr": "FC Twente'ye karşı ev sahibi yenilgi, etkileyici NEC serisinin sonu anlamına geliyor",
+      "summary_tr": "NEC için iç saha maçları genellikle bir partidir, ancak Pazar akşamı FC Twente karşısında sevinilecek çok az şey vardı. Bazı istatistikler Tukkers'a karşı özellikle hayal kırıklığı yaratan sonucu destekliyor."
+    },
+    {
+      "title": "Bayer Leverkusen striker Patrik Schick scores 100th Bundesliga goal",
+      "summary": "Bayer Leverkusen striker Patrik Schick scored his 100th Bundesliga goal in Die Werkself’s Matchday 11 encounter at Borussia Dortmund on Sunday.",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/patrik-schick-100th-goal-bayer-leverkusen-record-dortmund-40172",
+      "image_url": null,
+      "published": "2026-11-29T18:30:00",
+      "source": "Bundesliga Official",
+      "source_priority": 8,
+      "region": "germany",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:02:05.113287",
+      "priority_score": 51,
+      "categories": [
+        "match_results",
+        "bundesliga"
+      ],
+      "processed_at": "2026-11-30T05:04:39.270182",
+      "title_tr": "Bayer Leverkusen'in forveti Patrik Schick, Bundesliga'daki 100. golünü attı",
+      "summary_tr": "Bayer Leverkusen'in forvet oyuncusu Patrik Schick, Bundesliga'daki 100. golünü Die Werkself'in Pazar günü Borussia Dortmund'la karşılaştığı 11. Maç günü karşılaşmasında attı."
+    },
+    {
+      "title": "Arsenal 2-2 Manchester City (İngiltere Premier Lig)",
+      "summary": "Arsenal ile Manchester City, İngiltere Premier Lig'in 12. haftasında 2-2 berabere kaldı.",
+      "url": "https://www.hurriyet.com.tr/sporarena/arsenal-2-2-manchester-city-ingiltere-premier-lig-43395564",
+      "image_url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0c984ae4260a756c078ce9.jpg",
+      "published": "2026-11-29T21:25:00",
+      "source": "Hürriyet Spor",
+      "source_priority": 8,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:31:49.945998",
-      "priority_score": 52,
+      "fetched_at": "2026-11-30T05:03:08.850229",
+      "priority_score": 51,
+      "categories": [
+        "match_results",
+        "premier_league"
+      ],
+      "processed_at": "2026-11-30T05:04:39.400187",
+      "title_tr": "Arsenal 2-2 Manchester City (İngiltere Premier Lig)",
+      "summary_tr": "Arsenal ile Manchester City, İngiltere Premier Lig'in 12. haftasında 2-2 berabere kaldı."
+    },
+    {
+      "title": "Mason Greenwood: 'Fenerbahçe beni gol atmam için getirdi!'",
+      "summary": "Fenerbahçe'de Mason Greenwood, Milan Skriniar ve Nene, Erzurumspor FK galibiyetinin ardından açıklamalarda bulundu.",
+      "url": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-fenerbahce-beni-gol-atmam-icin-getirdi-43395490",
+      "image_url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0c7427e4260a756c078c7e.jpg",
+      "published": "2026-11-29T18:31:00",
+      "source": "Hürriyet Spor",
+      "source_priority": 8,
+      "region": "turkey",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:03:08.850448",
+      "priority_score": 51,
       "categories": [
         "match_results",
         "serie_a",
         "super_lig"
       ],
-      "processed_at": "2026-11-29T23:32:33.738447",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.435295",
+      "title_tr": "Mason Greenwood: 'Fenerbahçe beni gol atmam için getirdi!'",
+      "summary_tr": "Fenerbahçe'de Mason Greenwood, Milan Skriniar ve Nene, Erzurumspor FK galibiyetinin ardından açıklamalarda bulundu."
     },
     {
       "title": "Tottenham, 10 kişi kalan Sunderland'i 2 golle geçti!",
@@ -577,14 +497,73 @@
       "source_priority": 8,
       "region": "turkey",
       "language": "both",
-      "fetched_at": "2026-11-29T23:30:54.017145",
+      "fetched_at": "2026-11-30T05:03:08.850613",
       "priority_score": 51,
       "categories": [
         "match_results"
       ],
-      "processed_at": "2026-11-29T23:32:33.310461",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.460120",
+      "title_tr": "Tottenham, 10 kişi kalan Sunderland'i 2 golle geçti!",
+      "summary_tr": "Tottenham, 10 kişi kalan Sunderland'i 2-0 yenerek son 6 maçtaki 5. galibiyetini elde etti."
+    },
+    {
+      "title": "Galatasaray’da derbi öncesi prim ödemesi",
+      "summary": "Şampiyonlar Ligi’nde Aston Villa’yı 1-0 mağlup ederek moral depolayan Galatasaray’da yönetim, Beşiktaş derbisi öncesinde futbolculara prim ödemesi yaptı.",
+      "url": "https://www.cnnturk.com/spor/futbol/galatasarayda-derbi-oncesi-prim-odemesi-3499412",
+      "image_url": null,
+      "published": "2026-11-30T07:31:21",
+      "source": "CNN Türk Spor",
+      "source_priority": 8,
+      "region": "turkey",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:03:31.355322",
+      "priority_score": 51,
+      "categories": [
+        "super_lig"
+      ],
+      "processed_at": "2026-11-30T05:04:39.510294",
+      "title_tr": "Galatasaray’da derbi öncesi prim ödemesi",
+      "summary_tr": "Şampiyonlar Ligi’nde Aston Villa’yı 1-0 mağlup ederek moral depolayan Galatasaray’da yönetim, Beşiktaş derbisi öncesinde futbolculara prim ödemesi yaptı."
+    },
+    {
+      "title": "Newcastle earn needed win against high-flying Brighton",
+      "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+      "image_url": null,
+      "published": "2026-11-29T19:59:57",
+      "source": "BBC Sport Football",
+      "source_priority": 10,
+      "region": "global",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:01:08.012408",
+      "priority_score": 50,
+      "categories": [
+        "breaking_news"
+      ],
+      "processed_at": "2026-11-30T05:04:39.165656",
+      "title_tr": "Newcastle, yükseklerde uçan Brighton'a karşı gerekli galibiyeti aldı",
+      "summary_tr": "Newcastle, Brighton'a karşı kararlı bir performans sergileyerek son dört maçtaki ilk galibiyetini elde ederek, Seagulls'ın bu sezon kendi sahasında ilk yenilgisine ve üst üste ikinci lig mağlubiyetine neden oldu."
+    },
+    {
+      "title": "Fenerbahçe - Erzurumspor: 3-0",
+      "summary": "Süper Lig'de Erzurumspor FK'yi ağırlayan Fenerbahçe, sahadan 3-0'lık galibiyetle ayrıldı. Sarı-lacivertliler Oğuz Aydın, Milan Skriniar ve Mason Greenwood'un golleriyle üç puana uzandı.",
+      "url": "https://www.yenisafak.com/spor/fenerbahce-3-0-erzurumspor-mac-ozetini-izle-4877704",
+      "image_url": null,
+      "published": "2026-11-29T17:54:00",
+      "source": "Yeni Şafak Spor",
+      "source_priority": 6,
+      "region": "turkey",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:04:01.370283",
+      "priority_score": 47,
+      "categories": [
+        "match_results",
+        "serie_a",
+        "super_lig"
+      ],
+      "processed_at": "2026-11-30T05:04:39.734191",
+      "title_tr": "Fenerbahçe - Erzurumspor: 3-0",
+      "summary_tr": "Süper Lig'de Erzurumspor FK'yi ağırlayan Fenerbahçe, sahadan 3-0'lık galibiyetle ayrıldı. Sarı-lacivertliler Oğuz Aydın, Milan Skriniar ve Mason Greenwood'un golleriyle üç puana uzandı."
     },
     {
       "title": "Konrad Laimer joins extensive Bayern Munich injury list following draw in Hamburg",
@@ -596,15 +575,36 @@
       "source_priority": 8,
       "region": "germany",
       "language": "both",
-      "fetched_at": "2026-11-29T23:29:47.535452",
+      "fetched_at": "2026-11-30T05:02:05.117121",
       "priority_score": 46,
       "categories": [
         "injuries",
         "bundesliga"
       ],
-      "processed_at": "2026-11-29T23:32:33.167783",
-      "title_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT",
-      "summary_tr": "'AUTO' IS AN INVALID SOURCE LANGUAGE . EXAMPLE: LANGPAIR=EN|IT USING 2 LETTER ISO OR RFC3066 LIKE ZH-CN. ALMOST ALL LANGUAGES SUPPORTED BUT SOME MAY HAVE NO CONTENT"
+      "processed_at": "2026-11-30T05:04:39.317829",
+      "title_tr": "Konrad Laimer, Hamburg'daki beraberliğin ardından Bayern Münih'in kapsamlı sakatlık listesine katıldı",
+      "summary_tr": "Konrad Laimer, Bayern Münih'in Hamburg deplasmanında golsüz beraberliği sırasında sağ ayak bileğinden sakatlandıktan sonra ameliyat oldu."
+    },
+    {
+      "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 LeverkusenComo outclass Juventus, Napoli held at SassuoloRaphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠Deportivo A ⁠Coruña ​5-1 at Riazor on Sunday ⁠to move five points clear at ⁠the top of ​La Liga ‌before next ‌week’s showdown with ‌their nearest",
+      "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+      "image_url": null,
+      "published": "2026-11-29T23:09:40",
+      "source": "Guardian Football",
+      "source_priority": 9,
+      "region": "england",
+      "language": "both",
+      "fetched_at": "2026-11-30T05:01:42.327334",
+      "priority_score": 43,
+      "categories": [
+        "la_liga",
+        "serie_a",
+        "bundesliga"
+      ],
+      "processed_at": "2026-11-30T05:04:39.225726",
+      "title_tr": "Avrupa futbolu: Barcelona Deportivo'yu mağlup etti, Dortmund ise Leverkusen'e mağlup oldu",
+      "summary_tr": "Deportivo 1-5 Barselona, Dortmund 1-2 LeverkusenComo, Juventus ve Napoli'yi geride bıraktı SassuoloRaphinha, Barcelona'nın Pazar günü Riazor'da Deportivo A'yı Coruña'yı 5-1 mağlup etmesiyle ikinci yarıda hat-trick yaparak La Liga'nın zirvesine beş puanla yükseldi. en yakınlarıyla haftanın hesaplaşması"
     }
   ]
 }
